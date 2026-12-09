@@ -14,5 +14,5 @@ terraform {
     }
   }
 
-  required_version = "~> 1.0"
+  required_version = ">= 1.10, < 2.0" # use_lockfile in backend.tf needs 1.10+
 }

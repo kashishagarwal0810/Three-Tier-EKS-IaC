@@ -33,6 +33,9 @@ override.tf.json
 .terraformrc
 terraform.rc
 
+# Backend settings with my own bucket name (see terraform/backend.hcl.example)
+backend.hcl
+
 # Kubernetes Secret manifests: create secrets with kubectl instead (see README)
 k8s_manifests/**/secrets.yaml
 *.secret.yaml
