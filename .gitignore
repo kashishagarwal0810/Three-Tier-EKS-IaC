@@ -33,6 +33,10 @@ override.tf.json
 .terraformrc
 terraform.rc
 
+# Kubernetes Secret manifests: create secrets with kubectl instead (see README)
+k8s_manifests/**/secrets.yaml
+*.secret.yaml
+
 
 #node.js gitignore
 # Logs
