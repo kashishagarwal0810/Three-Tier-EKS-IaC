@@ -27,7 +27,9 @@ spec:
         imagePullPolicy: Always
         env:
           - name: REACT_APP_BACKEND_URL
-            value: "http://app.sandipdas.in/api/tasks" #$API_ELB_PUBLIC_FQDN #add your API_Load_Balancer DNS manually here if app does not run
+            # Relative URL: the browser calls /api on the same ALB that served the page,
+            # and the Ingress routes /api to the backend. No domain name is hard-coded.
+            value: "/api/tasks"
         ports:
         - containerPort: 3000
         # livenessProbe:

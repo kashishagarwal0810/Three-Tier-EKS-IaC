@@ -9,9 +9,10 @@ metadata:
     alb.ingress.kubernetes.io/target-type: ip
 spec:
   ingressClassName: alb
+  # No host: the ALB answers on its own DNS name (kubectl get ingress -n workshop).
+  # To use your own domain, add "host: <your-domain>" here and point a DNS record at the ALB.
   rules:
-    - host: app.sandipdas.in
-      http:
+    - http:
         paths:
           - path: /api
             pathType: Prefix
